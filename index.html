@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flowers Made With Code 🌸</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050509;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.garden {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flower {
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    animation: sway 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 12px #ff3b9d);
+}
+
+.flower:nth-child(2) {
+    transform: translate(-90px, -100px) scale(.8);
+    animation-delay: -1s;
+}
+
+.flower:nth-child(3) {
+    transform: translate(100px, 100px) scale(.85);
+    animation-delay: -2s;
+}
+
+.petal {
+    position: absolute;
+    width: 65px;
+    height: 110px;
+    left: 82px;
+    top: 10px;
+    transform-origin: 50% 100%;
+    border-radius: 50% 50% 45% 45%;
+    background: linear-gradient(
+        90deg,
+        #a90055,
+        #ff1680,
+        #ff73bd,
+        #d90067
+    );
+    box-shadow:
+        0 0 8px #ff69b4,
+        0 0 20px #ff1493;
+    animation: bloom 3s ease-in-out infinite alternate;
+}
+
+.petal:nth-child(1) { transform: rotate(0deg); }
+.petal:nth-child(2) { transform: rotate(60deg); }
+.petal:nth-child(3) { transform: rotate(120deg); }
+.petal:nth-child(4) { transform: rotate(180deg); }
+.petal:nth-child(5) { transform: rotate(240deg); }
+.petal:nth-child(6) { transform: rotate(300deg); }
+
+.center {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    background: radial-gradient(#fff3a0, #ffae00, #ff5b00);
+    border-radius: 50%;
+    top: 100px;
+    left: 97px;
+    box-shadow: 0 0 20px orange;
+    z-index: 5;
+}
+
+.stem {
+    position: absolute;
+    width: 9px;
+    height: 280px;
+    background: linear-gradient(90deg, #064c25, #48b34d);
+    top: 185px;
+    left: 112px;
+    border-radius: 20px;
+    z-index: -1;
+}
+
+.leaf {
+    position: absolute;
+    width: 85px;
+    height: 35px;
+    background: linear-gradient(45deg, #075b24, #65c83e);
+    border-radius: 100% 0 100% 0;
+    top: 300px;
+    left: 115px;
+    transform: rotate(-30deg);
+}
+
+@keyframes sway {
+    0%, 100% { rotate: -4deg; }
+    50% { rotate: 4deg; }
+}
+
+@keyframes bloom {
+    from { filter: brightness(.85); }
+    to { filter: brightness(1.3); }
+}
+</style>
+</head>
+
+<body>
+<div class="garden">
+
+    <div class="flower">
+        <div class="stem"></div>
+        <div class="leaf"></div>
+
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+
+        <div class="center"></div>
+    </div>
+
+    <div class="flower">
+        <div class="stem"></div>
+        <div class="leaf"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="center"></div>
+    </div>
+
+    <div class="flower">
+        <div class="stem"></div>
+        <div class="leaf"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="center"></div>
+    </div>
+
+</div>
+</body>
+</html>
